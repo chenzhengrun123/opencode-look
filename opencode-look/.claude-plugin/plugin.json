@@ -1,0 +1,14 @@
+{
+  "name": "opencode-look",
+  "version": "1.1.0",
+  "description": "仿 opencode 的终端对话布局：用户消息紫色竖条、正文橙色粗体与绿色代码、工具调用收成一行中文灰字，并附带同色深色主题。",
+  "author": {
+    "name": "chenzhengrun123（基于 Garvit Nangru 的 readable-layout 改编）",
+    "url": "https://github.com/chenzhengrun123"
+  },
+  "homepage": "https://github.com/chenzhengrun123/opencode-look",
+  "repository": "https://github.com/chenzhengrun123/opencode-look",
+  "license": "MIT",
+  "keywords": ["opencode", "layout", "terminal", "transcript", "theme"],
+  "types": "./types/index.d.ts"
+}

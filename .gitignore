@@ -1,0 +1,6 @@
+.claude-plugin/types/
+opencode-look/.claude-plugin/types/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,15 @@
+{
+  "name": "opencode-look",
+  "owner": {
+    "name": "chenzhengrun123",
+    "url": "https://github.com/chenzhengrun123"
+  },
+  "metadata": { "description": "让 Claude Code 终端对话区呈现 OpenCode 经典布局与深色配色" },
+  "plugins": [
+    {
+      "name": "opencode-look",
+      "source": "./opencode-look",
+      "description": "仿 opencode 的终端对话布局与深色配色，界面文字为中文。"
+    }
+  ]
+}
